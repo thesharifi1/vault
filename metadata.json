@@ -1,0 +1,5 @@
+{
+  "name": "NoteCode Vault",
+  "description": "A local-first code snippet manager and drafting tool with Vault management and Google Drive backup capabilities.",
+  "requestFramePermissions": []
+}
